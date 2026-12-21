@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "last_updated": "2026-12-20T03:56:48.796974+00:00",
-    "last_updated_display": "20 December 2026, 03:56 WIB",
+    "last_updated": "2026-12-21T04:22:11.539606+00:00",
+    "last_updated_display": "21 December 2026, 04:22 WIB",
     "report_title": "Karhutla Indonesia 2026 — Situasi & Penanganan",
     "scope": "Six priority provinces",
     "discovery_mode": "keywords + sitemap + internal links + site-restricted search",
@@ -283,7 +283,7 @@
         "hotspot",
         "kebakaran hutan dan lahan"
       ],
-      "pages_checked": 36,
+      "pages_checked": 34,
       "fetch_status": "OK"
     },
     {
@@ -300,7 +300,7 @@
         "karhutla",
         "hotspot"
       ],
-      "pages_checked": 36,
+      "pages_checked": 34,
       "fetch_status": "OK"
     },
     {
@@ -334,7 +334,7 @@
         "omc",
         "operasi modifikasi cuaca"
       ],
-      "pages_checked": 36,
+      "pages_checked": 34,
       "fetch_status": "OK"
     }
   ]
