@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T04:22:11.540718+00:00",
+  "generated_at": "2026-12-22T05:49:48.671272+00:00",
   "sources": [
     {
       "title": "BNPB — Dashboard Karhutla 2026",
@@ -71,7 +71,7 @@
         "hotspot",
         "kebakaran hutan dan lahan"
       ],
-      "pages_checked": 34,
+      "pages_checked": 36,
       "fetch_status": "OK"
     },
     {
@@ -88,7 +88,7 @@
         "karhutla",
         "hotspot"
       ],
-      "pages_checked": 34,
+      "pages_checked": 36,
       "fetch_status": "OK"
     },
     {
@@ -122,7 +122,7 @@
         "omc",
         "operasi modifikasi cuaca"
       ],
-      "pages_checked": 34,
+      "pages_checked": 36,
       "fetch_status": "OK"
     }
   ]
