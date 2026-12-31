@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T05:17:52.880694+00:00",
+  "generated_at": "2026-12-31T05:21:09.716542+00:00",
   "sources": [
     {
       "title": "BNPB — Dashboard Karhutla 2026",
@@ -122,7 +122,7 @@
         "omc",
         "operasi modifikasi cuaca"
       ],
-      "pages_checked": 36,
+      "pages_checked": 35,
       "fetch_status": "OK"
     }
   ]
