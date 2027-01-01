@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "last_updated": "2026-12-31T05:21:09.715557+00:00",
-    "last_updated_display": "31 December 2026, 05:21 WIB",
+    "last_updated": "2027-01-01T05:43:03.499081+00:00",
+    "last_updated_display": "01 January 2027, 05:43 WIB",
     "report_title": "Karhutla Indonesia 2026 — Situasi & Penanganan",
     "scope": "Six priority provinces",
     "discovery_mode": "keywords + sitemap + internal links + site-restricted search",
@@ -271,37 +271,35 @@
     },
     {
       "title": "BMKG — Karhutla & Hotspot Monitoring",
-      "description": "Keyword-discovered reference validated by relevance score.",
+      "description": "Keyword candidate did not meet the relevance threshold; fixed reference used.",
       "date": null,
-      "url": "https://www.bmkg.go.id/cuaca/karhutla",
-      "reference_type": "keyword_match",
-      "relevance_score": 27,
+      "url": "https://www.bmkg.go.id/cuaca/potensi-hujan-sepekan/prakiraan-cuaca-indonesia-sepekan-periode-22-28-september-2026-sebaran-asap-dan-karhutla-masih-menjadi-perhatian-hujan-lebat-masih-terjadi-di-sejumlah-wilayah",
+      "reference_type": "fixed_reference",
+      "relevance_score": 25,
       "validation_threshold": 18,
-      "validation_passed": true,
+      "validation_passed": false,
       "keyword_hits": [
-        "karhutla",
-        "hotspot",
-        "kebakaran hutan dan lahan"
-      ],
-      "pages_checked": 36,
-      "fetch_status": "OK"
-    },
-    {
-      "title": "BMKG — El Niño & Karhutla Risk",
-      "description": "Keyword-discovered reference validated by relevance score.",
-      "date": null,
-      "url": "https://www.bmkg.go.id/cuaca/karhutla",
-      "reference_type": "keyword_match",
-      "relevance_score": 20,
-      "validation_threshold": 18,
-      "validation_passed": true,
-      "keyword_hits": [
-        "el niño",
         "karhutla",
         "hotspot"
       ],
-      "pages_checked": 36,
-      "fetch_status": "OK"
+      "pages_checked": 0,
+      "fetch_status": "UNAVAILABLE"
+    },
+    {
+      "title": "BMKG — El Niño & Karhutla Risk",
+      "description": "Keyword candidate did not meet the relevance threshold; fixed reference used.",
+      "date": null,
+      "url": "https://www.bmkg.go.id/berita/dampak-el-nino-masih-perlu-diwaspadai-bmkg-perkuat-dukungan-pengendalian-karhutla",
+      "reference_type": "fixed_reference",
+      "relevance_score": 23,
+      "validation_threshold": 18,
+      "validation_passed": false,
+      "keyword_hits": [
+        "el niño",
+        "karhutla"
+      ],
+      "pages_checked": 0,
+      "fetch_status": "UNAVAILABLE"
     },
     {
       "title": "BNPB — Kalimantan Tengah Evaluation",
@@ -321,21 +319,20 @@
     },
     {
       "title": "BMKG — OMC Kalimantan Barat",
-      "description": "Keyword-discovered reference validated by relevance score.",
+      "description": "Keyword candidate did not meet the relevance threshold; fixed reference used.",
       "date": null,
-      "url": "https://www.bmkg.go.id/cuaca/modifikasi-cuaca",
-      "reference_type": "keyword_match",
-      "relevance_score": 26,
+      "url": "https://www.bmkg.go.id/berita/utama/optimalkan-potensi-hujan-untuk-redakan-karhutla-bmkg-omc-di-kalbar-buahkan-hasil",
+      "reference_type": "fixed_reference",
+      "relevance_score": 28,
       "validation_threshold": 18,
-      "validation_passed": true,
+      "validation_passed": false,
       "keyword_hits": [
         "kalimantan barat",
         "karhutla",
-        "omc",
-        "operasi modifikasi cuaca"
+        "omc"
       ],
-      "pages_checked": 35,
-      "fetch_status": "OK"
+      "pages_checked": 0,
+      "fetch_status": "UNAVAILABLE"
     }
   ]
 }
